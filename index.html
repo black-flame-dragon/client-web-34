@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group Three | Premium Digital Agency</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Accent Glows -->
+    <div class="glow-bg glow-bg-1"></div>
+    <div class="glow-bg glow-bg-2"></div>
+    <div class="glow-bg glow-bg-3"></div>
+
+    <!-- Header / Translucent Glass Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-dot"></span>
+                GROUP THREE
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-item active">Home</a>
+                <a href="#services" class="nav-item">Services</a>
+                <a href="#portfolio" class="nav-item">Work</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary btn-sm">Start Project</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Overlay -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+            <a href="#" class="logo">
+                <span class="logo-dot"></span>
+                GROUP THREE
+            </a>
+            <button class="close-drawer" id="closeDrawer" aria-label="Close Menu">&times;</button>
+        </div>
+        <nav class="drawer-links">
+            <a href="#home" class="drawer-item">Home</a>
+            <a href="#services" class="drawer-item">Services</a>
+            <a href="#portfolio" class="drawer-item">Work</a>
+            <a href="#about" class="drawer-item">About</a>
+            <a href="#contact" class="drawer-item">Contact</a>
+        </nav>
+        <div class="drawer-footer">
+            <a href="#contact" class="btn btn-primary w-full text-center">Start Project</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-tag">
+                        <span class="tag-pulse"></span>
+                        Next-Gen Digital Craft
+                    </div>
+                    <h1 class="hero-title">
+                        We shape the <span class="gradient-text">future</span> of digital space.
+                    </h1>
+                    <p class="hero-subtitle">
+                        A boutique design & development collective crafting bespoke interactive interfaces, luxury web
+                        aesthetics, and clean modern codebases.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#portfolio" class="btn btn-primary">View Our Projects</a>
+                        <a href="#services" class="btn btn-outline">Our Expertise</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3 class="stat-number" data-target="15">0</h3>
+                        <p class="stat-label">Creative Minds</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number" data-target="98">0</h3>
+                        <p class="stat-label">Projects Completed</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number" data-target="99">0</h3>
+                        <p class="stat-label">% Customer Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Core Capabilities</h2>
+                    <p class="section-subtitle">We merge art with logic to create web experiences that stand out, engage
+                        users, and elevate brands.</p>
+                </div>
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card reveal-on-scroll">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                                <line x1="8" y1="21" x2="16" y2="21" />
+                                <line x1="12" y1="17" x2="12" y2="21" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">High-End Engineering</h3>
+                        <p class="service-description">Blazing fast responsive websites built with clean architecture,
+                            strict SEO practices, and micro-interactive dynamics.</p>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="service-card reveal-on-scroll">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" />
+                                <path d="M12 8V16" />
+                                <path d="M8 12H16" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Glassmorphic UI/UX</h3>
+                        <p class="service-description">Modern, elegant user interfaces using glassmorphism, depth
+                            elements, curated color palettes, and flawless typography hierarchy.</p>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="service-card reveal-on-scroll">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Brand Identity</h3>
+                        <p class="service-description">Translating core business value propositions into visually
+                            stunning assets, consistent layouts, and recognizable digital styles.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Showcase -->
+        <section id="portfolio" class="portfolio-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Selected Works</h2>
+                    <p class="section-subtitle">A glimpse into recent design projects built with pristine layout
+                        precision and visual depth.</p>
+                </div>
+                <div class="portfolio-grid">
+                    <!-- Project 1 -->
+                    <div class="portfolio-card reveal-on-scroll">
+                        <div class="portfolio-image">
+                            <!-- Visual simulation of dark tech layout inside a showcase card -->
+                            <div class="project-mockup theme-aurora">
+                                <div class="mockup-glass">
+                                    <div class="mockup-header">
+                                        <span class="circle red"></span>
+                                        <span class="circle yellow"></span>
+                                        <span class="circle green"></span>
+                                    </div>
+                                    <div class="mockup-body">
+                                        <div class="skeleton-title"></div>
+                                        <div class="skeleton-text"></div>
+                                        <div class="skeleton-chart">
+                                            <div class="bar bar-1"></div>
+                                            <div class="bar bar-2"></div>
+                                            <div class="bar bar-3"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="project-tag">FINTECH PLATFORM</span>
+                            <h3 class="project-title">Aether Capital</h3>
+                            <p class="project-desc">A beautiful, translucent dashboard interface tracking cryptocurrency
+                                derivatives in real time.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="portfolio-card reveal-on-scroll">
+                        <div class="portfolio-image">
+                            <div class="project-mockup theme-cyber">
+                                <div class="mockup-glass">
+                                    <div class="mockup-header">
+                                        <span class="circle red"></span>
+                                        <span class="circle yellow"></span>
+                                        <span class="circle green"></span>
+                                    </div>
+                                    <div class="mockup-body">
+                                        <div class="skeleton-hero"></div>
+                                        <div class="skeleton-text-double"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="project-tag">LUXURY REAL ESTATE</span>
+                            <h3 class="project-title">Obsidian Spaces</h3>
+                            <p class="project-desc">Minimalist property showcase featuring immersive high-contrast dark
+                                style and parallax navigation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Creative philosophy Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <span class="about-tag">OUR PHILOSOPHY</span>
+                        <h2 class="about-title">Artistic integrity meets technical mastery.</h2>
+                        <p class="about-paragraph">
+                            We don't settle for standard templates. Every project is an original piece of digital
+                            craftsmanship, engineered from the ground up to ensure elite speed, flawless responsive
+                            layouts, and distinct aesthetics.
+                        </p>
+                        <p class="about-paragraph">
+                            By focusing on tiny details like glassmorphism borders, interactive blur filters, cohesive
+                            gradients, and micro-hover states, we deliver interfaces that user's won't just visit—they
+                            will feel them.
+                        </p>
+                    </div>
+                    <div class="about-visual">
+                        <div class="glass-sphere-container">
+                            <div class="glass-sphere"></div>
+                            <div class="glowing-ring"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-card">
+                    <div class="contact-info">
+                        <h2 class="contact-title">Let's build something exceptional.</h2>
+                        <p class="contact-desc">
+                            Have an upcoming project or want to collaborate with Group Three? Send us a message and our
+                            digital designers will reach out.
+                        </p>
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                                <span>princekohli68255@gmail.com</span>
+                            </div>
+                            <div class="detail-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                                <span>Tokyo • London • New York</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" required placeholder=" " class="form-input">
+                                <label for="name" class="form-label">Your Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" required placeholder=" " class="form-input">
+                                <label for="email" class="form-label">Email Address</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" required placeholder=" " class="form-input form-textarea"
+                                    rows="4"></textarea>
+                                <label for="message" class="form-label">Message</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                Send Inquiry
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="arrow-icon">
+                                    <line x1="5" y1="12" x2="19" y2="12" />
+                                    <polyline points="12,5 19,12 12,19" />
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-dot"></span>
+                    GROUP THREE
+                </a>
+                <p class="footer-desc">
+                    Designing interfaces that transcend time. Modern simplicity built on high-fidelity architecture.
+                </p>
+            </div>
+
+            <div class="footer-links-grid">
+                <div class="footer-col">
+                    <h4 class="footer-heading">Navigate</h4>
+                    <ul class="footer-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Work</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Socials</h4>
+                    <ul class="footer-list">
+                        <li><a href="#">Dribbble</a></li>
+                        <li><a href="#">Behance</a></li>
+                        <li><a href="#">GitHub</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Group Three Studio. All rights reserved.</p>
+            <p class="footer-credit">Designed for Excellence</p>
+        </div>
+    </footer>
+
+    <!-- App JavaScript -->
+    <script src="app.js"></script>
+</body>
+
+</html>
